@@ -6,7 +6,10 @@
   <component name="ChangeListManager">
     <list default="true" id="4f477b87-c4f7-43aa-88b7-fd69c893a8e6" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AuraBackend/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/AuraBackend/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuraBackend/src/main/java/com/example/AuraBackend/config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/AuraBackend/src/main/java/com/example/AuraBackend/config/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuraBackend/src/main/java/com/example/AuraBackend/controller/AuthController.java" beforeDir="false" afterPath="$PROJECT_DIR$/AuraBackend/src/main/java/com/example/AuraBackend/controller/AuthController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuraBackend/src/main/java/com/example/AuraBackend/controller/NotificationController.java" beforeDir="false" afterPath="$PROJECT_DIR$/AuraBackend/src/main/java/com/example/AuraBackend/controller/NotificationController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuraBackend/src/main/java/com/example/AuraBackend/controller/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/AuraBackend/src/main/java/com/example/AuraBackend/controller/UserController.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -190,7 +193,7 @@
       <workItem from="1774686374944" duration="2585000" />
       <workItem from="1774785274529" duration="2906000" />
       <workItem from="1774946010495" duration="14000" />
-      <workItem from="1774970787212" duration="624000" />
+      <workItem from="1774970787212" duration="1411000" />
     </task>
     <servers />
   </component>
