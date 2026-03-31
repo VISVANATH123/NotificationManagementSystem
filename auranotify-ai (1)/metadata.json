@@ -1,0 +1,9 @@
+{
+  "name": "AuraNotify AI",
+  "description": "Advanced AI-powered smart notification management system with real-time analytics and automated scheduling.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
